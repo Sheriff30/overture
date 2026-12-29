@@ -20,6 +20,9 @@ export async function SiteFooter({ lang }: { lang: Lang }) {
           </Link>
         </div>
       </div>
+      <p lang="en" dir="ltr" className="mx-auto max-w-7xl px-4 pb-6 text-center text-base">
+        Made with love by Sherif Fouad
+      </p>
     </footer>
   );
 }
