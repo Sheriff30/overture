@@ -1,0 +1,195 @@
+{
+  "site": {
+    "name": "Overture",
+    "description": "A concert hall. Pluck a string, choose your seat, and walk in with a ticket on your phone.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "tickets": "My tickets"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "taken": "One of those seats has just gone. The map is up to date again.",
+    "tooMany": "Six seats at most for one booking.",
+    "noShow": "There is no concert on that day.",
+    "expired": "The ten minutes are over and the seats went back. You can choose again.",
+    "enough": "That’s a lot of bookings for one day. Try again tomorrow.",
+    "tooLate": "It’s too late to give these back: the concert is today."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "season": "The season",
+    "visit": "Your visit"
+  },
+  "home": {
+    "title": "Sit close enough to hear the bow",
+    "text": "A hall with 216 seats, no bad ones, and something on it nearly every night.",
+    "see": "See what’s on",
+    "next": "Next on stage",
+    "choose": "Choose seats",
+    "season": "On this season"
+  },
+  "tier": {
+    "front": "Front",
+    "middle": "Middle",
+    "back": "Back",
+    "balcony": "Balcony"
+  },
+  "show": {
+    "when": "{date} at {time}",
+    "from": "From {money}",
+    "evenings": "Pick an evening",
+    "programme": "What you’ll hear",
+    "free": "Sold out | One seat left | {count} seats left",
+    "minutes": "No time | 1 minute | {count} minutes",
+    "length": "About {count} minutes. | About 1 minute. | About {count} minutes in all."
+  },
+  "seats": {
+    "title": "Seats for {show}",
+    "heading": "Where would you like to sit?",
+    "stage": "Stage",
+    "row": "Row {row}",
+    "seat": "Row {row}, seat {seat}, {money}",
+    "gone": "Row {row}, seat {seat}, taken",
+    "name": "Row {row}, seat {seat}",
+    "taken": "Taken",
+    "best": "Or let us choose",
+    "party": "People",
+    "find": "Find",
+    "noneTogether": "No seats left. | There isn’t a free seat. | There aren’t {count} free seats side by side.",
+    "choose": "Press a seat to choose it.",
+    "lonely": "All good. | That leaves one seat alone, which is hard to sell. Could you move along by one? | That leaves {count} seats alone, which are hard to sell. Could you move along by one?",
+    "total": "Total",
+    "hold": "Choose a seat first | Hold this seat | Hold these {count} seats",
+    "holdNote": "They’re yours for ten minutes while you finish."
+  },
+  "held": {
+    "open": "No seats held | One seat held | {count} seats held",
+    "left": "left to finish",
+    "none": "You’re not holding any seats",
+    "noneText": "Seats go back after ten minutes, so that someone else can have them."
+  },
+  "checkout": {
+    "title": "Nearly in your seat",
+    "name": "Name on the tickets",
+    "nameHint": "We’ll say it at the door.",
+    "submit": "Get the tickets",
+    "pay": "You pay at the box office. Nothing is charged here.",
+    "other": "Choose other seats"
+  },
+  "tickets": {
+    "title": "My tickets",
+    "open": "My tickets, none | My tickets, one | My tickets, {count}",
+    "empty": "No tickets yet",
+    "emptyText": "Book a seat and your ticket will be here, ready for the door.",
+    "done": "You’re in. Show this at the door, on your phone or printed.",
+    "date": "Date",
+    "time": "Starts",
+    "doors": "Doors",
+    "doorsText": "45 minutes before",
+    "name": "Name",
+    "seats": "Your seats",
+    "qr": "QR code of this ticket",
+    "print": "Print",
+    "paid": "{money} to pay at the box office",
+    "cancel": "Give the seats back",
+    "cancelTitle": "Give these seats back?",
+    "cancelText": "Someone else will be able to book them straight away.",
+    "cancelYes": "Give them back"
+  },
+  "visit": {
+    "title": "Come early, there’s soup",
+    "text": "3 String Street, two minutes from the river. The doors open 45 minutes before we start.",
+    "topics": {
+      "doors": {
+        "title": "Doors",
+        "text": "Open 45 minutes before the start. Your phone is your ticket; paper is fine too."
+      },
+      "late": {
+        "title": "Running late",
+        "text": "We’ll let you in at the first pause. There is a screen and a bench in the hallway until then."
+      },
+      "access": {
+        "title": "Getting around",
+        "text": "There is a lift to every level, six wheelchair places in row H, and a hearing loop in the stalls."
+      },
+      "coats": {
+        "title": "Coats and cases",
+        "text": "Free, by the stairs. Instruments have their own room, and it is warmer than ours."
+      },
+      "food": {
+        "title": "Soup",
+        "text": "Two kinds every night, one without meat. Finish it outside the hall, please: spoons carry."
+      },
+      "children": {
+        "title": "Children",
+        "text": "Welcome from five years old. On Sundays, younger ones too, and nobody minds the noise."
+      }
+    }
+  },
+  "footer": {
+    "last": "Phones off. Ears on.",
+    "where": "Overture, 3 String Street",
+    "box": "Box office open every day from noon",
+    "sample": "A sample hall: the concerts are invented and no money is taken."
+  }
+}
