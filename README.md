@@ -2,7 +2,7 @@
 
 A concert hall: strings you can pluck, posters drawn in code, a seat map that never sells a seat twice, and tickets with a QR code.
 
-**Live:** https://LIVE
+**Live:** https://overture-pi-one.vercel.app
 
 ## What it does
 
